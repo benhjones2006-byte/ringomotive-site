@@ -47,6 +47,12 @@ h3{font-size:22px;line-height:1.2}
 .top .btn{padding:12px 18px;font-size:15px;white-space:nowrap}
 .top .short{display:none}
 
+.top.dark{background:rgba(14,15,17,.92);backdrop-filter:blur(10px);border-bottom-color:#2C3036}
+.top.dark nav a:not(.btn){color:#A9AEB5}
+.top.dark nav a:not(.btn):hover{color:var(--white)}
+.top.dark .btn{background:var(--white);color:var(--ink);border-color:var(--white)}
+.top.dark .btn:hover{background:var(--steel);border-color:var(--steel)}
+
 /* Footer */
 .foot{border-top:1px solid var(--steel);padding:36px 0 44px;font-size:15px;color:var(--graphite)}
 .foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 40px}
