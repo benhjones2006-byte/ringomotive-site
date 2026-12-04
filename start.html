@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claim your free month | Ringomotive</title>
+<meta name="description" content="Tell us how your business works and we'll set Ringomotive up for you. Your free month starts the day you go live.">
+<meta property="og:title" content="Claim your free month | Ringomotive">
+<meta property="og:image" content="https://ringomotive.co.uk/og.png">
+<meta name="theme-color" content="#F5F6F7">
+<link rel="icon" href="/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
+<style>
+.page{padding:clamp(40px,6vw,80px) 0 clamp(64px,8vw,104px)}
+.page .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(32px,6vw,80px);align-items:start}
+.page h1{font-size:clamp(46px,6.4vw,80px);margin-bottom:20px}
+.page .lead{max-width:44ch}
+
+/* Form */
+form{margin-top:44px}
+fieldset{border:none;padding:0;margin:0 0 48px}
+legend{font:600 28px/1.1 var(--head);padding:0;margin-bottom:6px;display:flex;gap:14px;align-items:baseline}
+legend span{font-size:18px;color:var(--graphite)}
+.help{color:var(--graphite);font-size:16px;margin-bottom:22px;max-width:60ch}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px 24px}
+.full{grid-column:1 / -1}
+label{display:block;font-weight:600;font-size:16px;margin-bottom:7px}
+label .opt{font-weight:400;color:var(--graphite)}
+input[type=text],input[type=email],input[type=tel],input[type=url],select,textarea{width:100%;font:400 17px/1.4 var(--body);color:var(--ink);background:var(--white);border:1.5px solid var(--steel);border-radius:4px;padding:13px 14px}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px rgba(14,15,17,.12)}
+.hint{font-size:14px;color:var(--graphite);margin-top:6px}
+.invalid input,.invalid select,.invalid textarea{border-color:var(--err)}
+.err{display:none;font-size:14px;color:var(--err);margin-top:6px}
+.invalid .err{display:block}
+
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.plan input{position:absolute;opacity:0}
+.plan label{margin:0;cursor:pointer;display:block;height:100%;background:var(--white);border:1.5px solid var(--steel);border-radius:4px;padding:16px;font-weight:400}
+.plan b{display:block;font:600 22px/1 var(--head)}
+.plan .p{display:block;font-weight:600;margin:6px 0 8px}
+.plan small{display:block;font-size:14px;color:var(--graphite);line-height:1.4}
+.plan input:checked + label{border-color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.plan input:focus-visible + label{outline:3px solid var(--ink);outline-offset:2px}
+
+.check{display:flex;gap:12px;align-items:flex-start;font-size:16px}
+.check input{width:20px;height:20px;margin-top:3px;accent-color:var(--ink);flex:none}
+.check label{font-weight:400;margin:0}
+.submit-row{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;margin-top:28px}
+.status{font-size:16px}
+.status.bad{color:var(--err)}
+button.btn{font-family:var(--body)}
+button.btn[disabled]{opacity:.6;cursor:progress}
+
+/* Side: what happens next */
+aside{position:sticky;top:104px;background:var(--white);border:1px solid var(--steel);border-radius:6px;padding:clamp(24px,3vw,36px)}
+aside h2{font-size:30px;margin-bottom:20px}
+aside ol{padding-left:22px;display:grid;gap:16px}
+aside li{padding-left:6px}
+aside li b{display:block}
+aside li span{color:var(--graphite);font-size:16px}
+aside h3{font-size:20px;margin:30px 0 10px;padding-top:24px;border-top:1px solid var(--steel-soft)}
+aside ul{padding-left:20px;display:grid;gap:8px;font-size:16px;color:var(--graphite)}
+
+.done{display:none;margin-top:44px;padding:32px;background:var(--white);border:1px solid var(--steel);border-left:6px solid var(--signal);border-radius:4px}
+.done h2{font-size:36px;margin-bottom:12px}
+.done p{color:var(--graphite);max-width:52ch}
+.done p + p{margin-top:12px}
+
+@media (max-width:900px){
+  .page .wrap{grid-template-columns:1fr}
+  aside{position:static}
+}
+@media (max-width:620px){
+  .grid{grid-template-columns:1fr}
+  .plans{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a href="/" aria-label="Ringomotive home"><img src="/logo-light-bg.svg" alt="Ringomotive" width="160" height="28"></a>
+  <nav aria-label="Main"><a href="/#how">How it works</a><a href="/#pricing">Pricing</a><a href="/#questions">Questions</a></nav>
+</div></header>
+
+<main class="page"><div class="wrap">
+  <div>
+    <h1>Claim your free month.</h1>
+    <p class="lead">Tell us how your business works and we'll set everything up for you. It takes about five minutes. No card needed.</p>
+
+    <form id="signup" novalidate>
+      <fieldset>
+        <legend><span>1</span>Your business</legend>
+        <div class="grid">
+          <div class="field full"><label for="business_name">Business name</label><input id="business_name" name="business_name" type="text" autocomplete="organization" required><p class="err">Enter your business name.</p></div>
+          <div class="field"><label for="contact_name">Your name</label><input id="contact_name" name="contact_name" type="text" autocomplete="name" required><p class="err">Enter your name.</p></div>
+          <div class="field"><label for="trade">What you do</label>
+            <select id="trade" name="trade" required>
+              <option value="">Choose one</option>
+              <option>PPF / wraps</option><option>Detailing / ceramic coating</option><option>Valeting</option><option>Window tinting</option><option>Dent repair / smart repair</option><option>Alloy wheel repair</option><option>Remapping / tuning</option><option>Mobile mechanic</option><option>Garage / servicing</option><option>Body shop</option><option>Other</option>
+            </select><p class="err">Choose what you do.</p></div>
+          <div class="field"><label for="area">Town or area you cover</label><input id="area" name="area" type="text" autocomplete="address-level2" required><p class="err">Enter your area.</p></div>
+          <div class="field"><label for="website">Website <span class="opt">(if you have one)</span></label><input id="website" name="website" type="text" inputmode="url" placeholder="yourbusiness.co.uk"></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend><span>2</span>How to reach you</legend>
+        <p class="help">We'll use these to book your setup and to send you new enquiries once you're live.</p>
+        <div class="grid">
+          <div class="field"><label for="mobile">Your mobile</label><input id="mobile" name="mobile" type="tel" autocomplete="tel" required><p class="err">Enter a mobile number we can text.</p></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required><p class="err">Enter a valid email address.</p></div>
+          <div class="field full"><label for="alerts_to">Where should new enquiries reach you?</label>
+            <select id="alerts_to" name="alerts_to"><option>Text message</option><option>WhatsApp</option><option>Email</option><option>Text and email</option></select></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend><span>3</span>Your phone and messages</legend>
+        <p class="help">This is the number customers ring. We need the network so we can send you the right call-forwarding code.</p>
+        <div class="grid">
+          <div class="field"><label for="business_phone">Number customers call</label><input id="business_phone" name="business_phone" type="tel" required><p class="err">Enter the number customers ring.</p><p class="hint">Can be the same as your mobile.</p></div>
+          <div class="field"><label for="phone_type">Is it a mobile or a landline?</label>
+            <select id="phone_type" name="phone_type"><option>Mobile</option><option>Landline</option><option>Not sure</option></select></div>
+          <div class="field"><label for="network">Network or phone provider</label>
+            <select id="network" name="network" required>
+              <option value="">Choose one</option>
+              <option>EE</option><option>O2</option><option>Vodafone</option><option>Three</option><option>Sky Mobile</option><option>giffgaff</option><option>Tesco Mobile</option><option>iD Mobile</option><option>BT Mobile</option><option>Virgin Mobile</option><option>Lebara / Lyca / other</option><option>BT landline</option><option>Virgin Media landline</option><option>Other landline / VoIP</option><option>Not sure</option>
+            </select><p class="err">Choose your network, or "Not sure".</p></div>
+          <div class="field"><label for="instagram">Instagram <span class="opt">(if you use it)</span></label><input id="instagram" name="instagram" type="text" placeholder="@yourbusiness"></div>
+          <div class="field full"><label for="whatsapp">Do customers message you on WhatsApp?</label>
+            <select id="whatsapp" name="whatsapp"><option>No</option><option>Yes, on WhatsApp Business</option><option>Yes, on normal WhatsApp</option><option>Not sure</option></select></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend><span>4</span>How you work</legend>
+        <p class="help">We use this to write your replies in your words. Rough answers are fine; we'll check them with you.</p>
+        <div class="grid">
+          <div class="field full"><label for="opening_hours">Opening hours</label><input id="opening_hours" name="opening_hours" type="text" placeholder="Mon–Fri 8–6, Sat 9–1" required><p class="err">Enter your opening hours.</p></div>
+          <div class="field full"><label for="services_prices">Main jobs and rough prices</label><textarea id="services_prices" name="services_prices" placeholder="Full front PPF from £1,200&#10;Enhancement detail from £180&#10;Ceramic coating from £450" required></textarea><p class="err">List a few of your main jobs.</p></div>
+          <div class="field full"><label for="quote_info">What do you need from a customer to quote?</label><input id="quote_info" name="quote_info" type="text" placeholder="Make and model, photos, postcode, when they want it done"></div>
+          <div class="field"><label for="booking_method">How do customers book?</label>
+            <select id="booking_method" name="booking_method"><option>I book them in myself</option><option>Online booking link</option><option>Deposit then book</option><option>Other</option></select></div>
+          <div class="field"><label for="booking_link">Booking link <span class="opt">(if you have one)</span></label><input id="booking_link" name="booking_link" type="text" inputmode="url"></div>
+          <div class="field full"><label for="reply_tone">How should replies sound?</label>
+            <select id="reply_tone" name="reply_tone"><option>Friendly and casual, like I'd text</option><option>Polite and professional</option><option>Short and to the point</option></select></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend><span>5</span>Your plan</legend>
+        <p class="help">Free for your first month whichever you choose. You can change plan any time.</p>
+        <div class="plans" role="radiogroup" aria-label="Plan">
+          <div class="plan"><input type="radio" id="plan-lite" name="plan" value="Lite"><label for="plan-lite"><b>Lite</b><span class="p">£20 a month</span><small>Text-back on missed calls, booking link, monthly report.</small></label></div>
+          <div class="plan"><input type="radio" id="plan-standard" name="plan" value="Standard" checked><label for="plan-standard"><b>Standard</b><span class="p">£40 a month</span><small>Adds quote chasing on day 2 and 5, reminders, review requests and the AI receptionist option.</small></label></div>
+          <div class="plan"><input type="radio" id="plan-pro" name="plan" value="Pro"><label for="plan-pro"><b>Pro</b><span class="p">£75 a month</span><small>Adds the AI receptionist on every call and Instagram, WhatsApp and web in one inbox.</small></label></div>
+        </div>
+        <div class="grid" style="margin-top:24px">
+          <div class="field full"><label for="setup_call_time">Best time for a 20-minute setup call</label><input id="setup_call_time" name="setup_call_time" type="text" placeholder="e.g. weekday lunchtimes, after 5pm"></div>
+          <div class="field full"><label for="notes">Anything else we should know? <span class="opt">(optional)</span></label><textarea id="notes" name="notes" style="min-height:80px"></textarea></div>
+        </div>
+      </fieldset>
+
+      <div class="field check"><input type="checkbox" id="consent" name="consent" required><label for="consent">I'm happy for Ringomotive to contact me about setting this up, and I've read the <a href="/#privacy">privacy notice</a>.</label></div>
+      <p class="err" id="consent-err" style="margin-left:32px">Tick the box so we can contact you.</p>
+      <input type="text" name="company_url" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+
+      <div class="submit-row">
+        <button class="btn" type="submit" id="submit">Claim my free month</button>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+      </div>
+    </form>
+
+    <div class="done" id="done" tabindex="-1">
+      <h2>Got it. We'll be in touch.</h2>
+      <p>We'll text you within one working day to book your 20-minute setup call. Before the call we'll write your replies and send them for your OK.</p>
+      <p>Your free month starts the day you go live, not today. Questions in the meantime? Email <a href="mailto:hello@ringomotive.co.uk">hello@ringomotive.co.uk</a>.</p>
+    </div>
+  </div>
+
+  <aside aria-labelledby="next-h">
+    <h2 id="next-h">What happens next</h2>
+    <ol>
+      <li><b>We text you within one working day</b><span>to book a 20-minute setup call at a time that suits you.</span></li>
+      <li><b>We write your replies</b><span>in your words, from what you tell us here, and send them for your OK.</span></li>
+      <li><b>You turn on call forwarding</b><span>on the call. We send the exact code for your network; it takes a minute and you keep your number.</span></li>
+      <li><b>We test it together</b><span>We ring your number, you see the reply go out and the enquiry land on your phone.</span></li>
+      <li><b>You're live, and your free month starts</b><span>We aim for within two working days of signing up. We'll check in before the month ends to see if you want to carry on.</span></li>
+    </ol>
+    <h3>Have these to hand</h3>
+    <ul>
+      <li>The phone customers ring you on</li>
+      <li>Your rough prices and opening hours</li>
+      <li>Your booking link, if you use one</li>
+      <li>For Pro: your Instagram and WhatsApp Business logins</li>
+    </ul>
+  </aside>
+</div></main>
+
+<footer class="foot"><div class="wrap">
+  <div>© 2026 Ringomotive, Stockport. Ringomotive is a trading name of Ben Jones.</div>
+  <div><a href="https://instagram.com/ringomotive">Instagram</a> &nbsp; <a href="mailto:hello@ringomotive.co.uk">hello@ringomotive.co.uk</a></div>
+</div></footer>
+
+<script>
+(function(){
+  var SUPABASE_URL = "https://xncueroigwjchdxdqgfg.supabase.co";
+  var SUPABASE_KEY = "sb_publishable_9Z-fdnZqVRrDPfw7xslgkg_-RJPJT6-";
+  var form = document.getElementById("signup");
+  var statusEl = document.getElementById("status");
+  var btn = document.getElementById("submit");
+
+  // Preselect a plan from ?plan=
+  try {
+    var p = new URLSearchParams(location.search).get("plan");
+    var map = {lite:"plan-lite", standard:"plan-standard", pro:"plan-pro"};
+    if (p && map[p.toLowerCase()]) document.getElementById(map[p.toLowerCase()]).checked = true;
+  } catch(e) {}
+
+  function setInvalid(el, bad){
+    var f = el.closest(".field"); if (f) f.classList.toggle("invalid", bad);
+  }
+  function check(){
+    var first = null, ok = true;
+    form.querySelectorAll("[required]").forEach(function(el){
+      var bad;
+      if (el.type === "checkbox") bad = !el.checked;
+      else if (el.type === "email") bad = !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim());
+      else if (el.type === "tel") bad = el.value.replace(/\D/g,"").length < 10;
+      else bad = !el.value.trim();
+      setInvalid(el, bad);
+      if (el.id === "consent") document.getElementById("consent-err").style.display = bad ? "block" : "none";
+      if (bad && !first) first = el;
+      if (bad) ok = false;
+    });
+    if (first) first.focus();
+    return ok;
+  }
+  form.addEventListener("input", function(e){ if (e.target.closest(".invalid")) setInvalid(e.target, false); });
+
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    statusEl.textContent = ""; statusEl.className = "status";
+    if (form.company_url.value) return; // bot trap
+    if (!check()) { statusEl.textContent = "Some details are missing. Check the highlighted fields."; statusEl.className = "status bad"; return; }
+    var d = new FormData(form), row = {};
+    ["business_name","contact_name","trade","area","website","mobile","email","alerts_to","business_phone","phone_type","network","instagram","whatsapp","opening_hours","services_prices","quote_info","booking_method","booking_link","reply_tone","plan","setup_call_time","notes"].forEach(function(k){
+      var v = (d.get(k) || "").toString().trim(); row[k] = v || null;
+    });
+    row.consent = true;
+    row.source = "website /start";
+    btn.disabled = true; btn.textContent = "Sending…";
+    fetch(SUPABASE_URL + "/rest/v1/ringomotive_signups", {
+      method: "POST",
+      headers: {"apikey": SUPABASE_KEY, "Authorization": "Bearer " + SUPABASE_KEY, "Content-Type": "application/json", "Prefer": "return=minimal"},
+      body: JSON.stringify(row)
+    }).then(function(r){
+      if (!r.ok) throw new Error(r.status);
+      form.style.display = "none";
+      var done = document.getElementById("done"); done.style.display = "block"; done.focus();
+      window.scrollTo({top: done.getBoundingClientRect().top + window.scrollY - 120});
+    }).catch(function(){
+      btn.disabled = false; btn.textContent = "Claim my free month";
+      statusEl.textContent = "That didn't send. Check your connection and try again, or email hello@ringomotive.co.uk.";
+      statusEl.className = "status bad";
+    });
+  });
+})();
+</script>
+</body>
+</html>
