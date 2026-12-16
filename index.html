@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ringomotive | First to answer. Any hour.</title>
-<meta name="description" content="Ringomotive replies to every missed call, DM and WhatsApp in seconds, chases your quotes and books the job. Built for car specialists: PPF, wraps, detailing, dent repair, mobile mechanics and garages.">
-<meta property="og:title" content="Ringomotive | First to answer. Any hour.">
-<meta property="og:description" content="Every missed call, DM and WhatsApp answered in seconds. Built for car specialists.">
+<title>Ringomotive | Websites and AI receptionists for independent car dealers and garages</title>
+<meta name="description" content="Ringomotive builds independent car dealers and garages a website that brings enquiries in, and an AI receptionist that answers every one, day or night. Stockport, Greater Manchester.">
+<meta property="og:title" content="Ringomotive | More enquiries. Every one answered.">
+<meta property="og:description" content="Websites and AI receptionists for independent car dealers and garages.">
 <meta property="og:image" content="https://ringomotive.co.uk/og.png">
 <meta property="og:url" content="https://ringomotive.co.uk/">
-<meta name="theme-color" content="#0E0F11">
+<meta name="theme-color" content="#F5F6F7">
 <link rel="icon" href="/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,79 +17,99 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/site.css">
 <style>
-/* Hero: studio reveal */
-.hero{background:radial-gradient(120% 90% at 70% 10%,#24282E 0%,#0E0F11 60%);color:var(--white);padding:clamp(48px,7vw,96px) 0 clamp(56px,7vw,96px);overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:clamp(32px,6vw,88px);align-items:center}
-.hero-copy{max-width:760px}
-.hero-clip{margin:0}
-.hero-clip figcaption{font-size:14px;color:#8A9099;margin-top:10px}
-.hero h1{margin-bottom:26px}
-.hero .lead{color:var(--steel)}
-.hero .fine{color:#8A9099}
-.hero .actions{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;margin:34px 0 16px}
-.hero .textlink{color:var(--white)}
-.btn.light{background:var(--white);color:var(--ink);border-color:var(--white)}
-.btn.light:hover{background:var(--steel);border-color:var(--steel)}
-.how-head{display:block}
-.clip{border:1px solid #2C3036;border-radius:14px;overflow:hidden;background:var(--ink);aspect-ratio:9/16}
-.clip video{width:100%;height:100%;object-fit:cover}
+/* Hero: the forecourt, online and answered */
+.hero{padding:clamp(44px,6vw,88px) 0 clamp(56px,7vw,96px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:clamp(32px,6vw,80px);align-items:center}
+.kicker{font:600 15px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--graphite);margin-bottom:22px}
+.hero h1{margin-bottom:24px}
+.hero .actions{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;margin:32px 0 14px}
 
-/* Trades board */
-.board{background:#16181C;color:var(--white);border-top:1px solid #2C3036;padding:28px 0 30px}
-.board .wrap{display:grid;grid-template-columns:auto 1fr;gap:16px 40px;align-items:baseline}
+/* Listing card (a car page from a Ringomotive site) */
+.listing{background:var(--white);border:1px solid var(--steel);border-radius:6px;box-shadow:0 24px 48px -28px rgba(14,15,17,.35);overflow:hidden}
+.listing .bar{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--steel-soft);font-size:13px;color:var(--graphite)}
+.listing .bar i{width:9px;height:9px;border-radius:50%;background:var(--steel);display:block}
+.listing .bar span{margin-left:8px}
+.sticker{margin:18px;border:2px solid var(--ink);border-radius:3px}
+.sticker .reg{display:flex;justify-content:space-between;align-items:center;background:var(--ink);color:var(--white);padding:10px 14px;font:600 15px/1 var(--body);letter-spacing:.04em}
+.sticker .reg b{background:#F2C94C;color:var(--ink);padding:5px 9px;border-radius:2px;font:600 16px/1 var(--head);letter-spacing:.08em}
+.sticker h2{font-size:30px;padding:16px 14px 4px;max-width:none}
+.sticker .sub{padding:0 14px 14px;color:var(--graphite);font-size:15px}
+.sticker dl{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--steel-soft)}
+.sticker dl div{padding:10px 14px;border-right:1px solid var(--steel-soft)}
+.sticker dl div:last-child{border-right:none}
+.sticker dt{font-size:12px;color:var(--graphite)}
+.sticker dd{margin:0;font:600 17px/1.2 var(--head)}
+.sticker .price{display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:space-between;align-items:baseline;border-top:2px solid var(--ink);padding:12px 14px}
+.sticker .price strong{font:600 38px/1 var(--head)}
+.sticker .price span{font-size:14px;color:var(--graphite)}
+.log{margin:0 18px 18px;border-top:1px dashed var(--steel);padding-top:14px}
+.log h3{font:600 13px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--graphite);margin-bottom:10px}
+.log ol{list-style:none;padding:0;display:grid;gap:8px;font-size:15px}
+.log li{display:grid;grid-template-columns:52px 1fr;gap:10px}
+.log time{font:600 15px/1.4 var(--head);color:var(--graphite)}
+.log li:last-child b{color:var(--signal-text)}
+
+/* Built-for board */
+.board{background:var(--ink);color:var(--white);padding:26px 0 28px}
+.board .wrap{display:grid;grid-template-columns:auto 1fr;gap:14px 40px;align-items:baseline}
 .board-h{font:500 16px/1 var(--body);color:#8A9099}
 .board ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px 0}
-.board li{font:500 clamp(20px,2vw,26px)/1.3 var(--head);color:var(--steel)}
-.board li:not(:last-child)::after{content:"/";margin:0 16px;color:#4A4F57}
-
-/* Job card */
-.jobcard{margin-top:14px;background:var(--paper);border:1px solid var(--steel);border-top:4px solid var(--ink);border-radius:3px;padding:10px 12px;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px}
-.jobcard dt{color:var(--graphite)}
-.jobcard dd{margin:0;font-weight:600}
+.board li{font:500 clamp(19px,1.9vw,25px)/1.3 var(--head);color:var(--steel)}
+.board li:not(:last-child)::after{content:"/";margin:0 14px;color:#4A4F57}
+.board li.first{color:var(--white)}
 
 /* Sections */
 .band{padding:clamp(64px,8vw,112px) 0;border-top:1px solid var(--steel)}
 .band.white{background:var(--white)}
 .band h2{max-width:20ch}
-.band .intro{margin-top:18px;max-width:58ch;color:var(--graphite);font-size:19px}
+.band .intro{margin-top:18px;max-width:60ch;color:var(--graphite);font-size:19px}
+.pillar-no{font:600 15px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--signal-text);margin-bottom:16px;display:block}
 
-/* The enquiry timeline: the page's one big idea */
+/* Pillar 1: websites */
+.site-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 48px;margin-top:56px}
+.site-grid h3{margin-bottom:8px}
+.site-grid p{color:var(--graphite);font-size:17px}
+.note{margin-top:48px;padding:20px 24px;border-left:4px solid var(--ink);background:var(--paper);max-width:76ch;font-size:17px}
+
+/* Pillar 2: the enquiry timeline */
 .run{list-style:none;padding:0;margin-top:56px;display:grid;grid-template-columns:repeat(5,1fr);position:relative}
 .run::before{content:"";position:absolute;left:0;right:0;top:44px;height:2px;background:var(--ink)}
 .run li{position:relative;padding:0 20px 0 0}
 .run time{display:block;height:26px;font:600 26px/1 var(--head);letter-spacing:.01em}
-.run .tick{display:block;width:14px;height:14px;border-radius:50%;background:var(--white);border:2px solid var(--ink);margin:12px 0 18px;position:relative;z-index:1}
+.run .tick{display:block;width:14px;height:14px;border-radius:50%;background:var(--paper);border:2px solid var(--ink);margin:12px 0 18px;position:relative;z-index:1}
 .run li:last-child .tick{background:var(--signal);border-color:var(--signal)}
 .run h3{font-size:20px;margin-bottom:6px}
 .run p{font-size:16px;color:var(--graphite)}
 .run q{display:block;quotes:none;margin-top:12px;padding-left:12px;border-left:3px solid var(--steel);font-size:15px;color:var(--ink)}
 .run li:last-child h3{color:var(--signal-text)}
-
-/* What it does */
-.covers{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 48px;margin-top:56px}
+.jobcard{margin-top:14px;background:var(--white);border:1px solid var(--steel);border-top:4px solid var(--ink);border-radius:3px;padding:10px 12px;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px}
+.jobcard dt{color:var(--graphite)}
+.jobcard dd{margin:0;font-weight:600}
+.covers{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 48px;margin-top:72px;padding-top:48px;border-top:1px solid var(--steel)}
 .covers h3{margin-bottom:8px}
 .covers p{color:var(--graphite);font-size:17px}
-.trades{margin-top:56px;padding-top:28px;border-top:1px solid var(--steel-soft);font-size:19px;max-width:70ch}
-.trades b{font-weight:600}
+.garages{margin-top:48px;font-size:19px;max-width:70ch}
 
 /* Pricing table */
 .table-scroll{margin-top:48px;overflow-x:auto;-webkit-overflow-scrolling:touch}
-table.plans{width:100%;min-width:640px;border-collapse:collapse;background:var(--white);font-size:17px}
+table.plans{width:100%;min-width:680px;border-collapse:collapse;background:var(--white);font-size:17px}
 .plans th,.plans td{padding:16px 20px;text-align:left;border-bottom:1px solid var(--steel-soft);vertical-align:top}
 .plans thead th{padding-top:26px;vertical-align:bottom;border-bottom:2px solid var(--ink)}
 .plans thead th:first-child{width:34%}
 .plans .spec-h{font:500 16px var(--body);color:var(--graphite)}
-.plans .name{display:block;font:600 26px/1 var(--head)}
+.plans .name{display:block;font:600 26px/1.05 var(--head)}
 .plans .amt{display:block;font:600 44px/1 var(--head);margin-top:12px}
 .plans .amt small{font:500 16px var(--body);color:var(--graphite)}
-.plans .rec{border-top:6px solid var(--ink)}
+.plans .rec{border-top:6px solid var(--ink);background:#FAFBFB}
+.plans td.recc{background:#FAFBFB}
 .plans .flag{display:block;font:600 14px/1 var(--body);color:var(--signal-text);margin-bottom:10px}
 .plans tbody th{font-weight:500}
 .plans td.y{font-weight:600}
 .plans td.n{color:#9AA0A7}
 .plans tfoot td{padding:24px 20px 28px;border-bottom:none}
-.plans tfoot .btn{padding:14px 18px;font-size:16px;width:100%;text-align:center}
-.founding{margin-top:28px;max-width:70ch;font-size:17px}
+.plans tfoot .btn{padding:14px 12px;font-size:16px;width:100%;text-align:center;white-space:nowrap}
+.founding{margin-top:28px;max-width:76ch;font-size:17px}
+.founding + .fine{margin-top:10px;max-width:76ch}
 
 /* Questions */
 .qa{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px 64px;margin-top:8px}
@@ -102,12 +122,13 @@ table.plans{width:100%;min-width:640px;border-collapse:collapse;background:var(-
 .qa details p{margin-top:10px;color:var(--graphite);max-width:60ch}
 
 /* Close */
-.close{padding:clamp(72px,9vw,120px) 0;border-top:1px solid var(--steel);background:var(--ink);color:var(--white)}
+.close{padding:clamp(72px,9vw,120px) 0;background:var(--ink);color:var(--white)}
 .close .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end}
-.close p{color:var(--steel);margin-top:16px;max-width:48ch;font-size:19px}
+.close p{color:var(--steel);margin-top:16px;max-width:50ch;font-size:19px}
 .close .btn{background:var(--white);color:var(--ink);border-color:var(--white)}
 .close .btn:hover{background:var(--steel);border-color:var(--steel)}
 .close .alt{display:block;margin-top:16px;color:var(--steel);font-size:16px}
+.close .slogan{display:block;margin-top:28px;font:600 15px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:#8A9099}
 
 @media (max-width:960px){
   .run{grid-template-columns:1fr;gap:0}
@@ -115,132 +136,172 @@ table.plans{width:100%;min-width:640px;border-collapse:collapse;background:var(-
   .run li{display:grid;grid-template-columns:34px 1fr;padding:0 0 32px}
   .run .tick{grid-row:1 / span 3;margin:6px 0 0}
   .run time{font-size:22px;height:auto;margin-bottom:6px}
-  .covers{grid-template-columns:1fr 1fr}
+  .covers,.site-grid{grid-template-columns:1fr 1fr}
 }
 @media (max-width:820px){
   .hero .wrap{grid-template-columns:1fr}
-  .hero .wrap{grid-template-columns:1fr}
-  .hero-clip{width:min(260px,80%)}
-  .how-head{grid-template-columns:1fr}
   .board .wrap{grid-template-columns:1fr;gap:10px}
   .board ul{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px}
   .board li{font-size:18px}
   .board li:not(:last-child)::after{content:none}
-  .covers{grid-template-columns:1fr}
+  .covers,.site-grid{grid-template-columns:1fr}
   .qa{grid-template-columns:1fr}
   .close .wrap{grid-template-columns:1fr}
+  .sticker dl{grid-template-columns:repeat(2,1fr)}
+  .sticker dl div:nth-child(2){border-right:none}
+  .sticker dl div:nth-child(-n+2){border-bottom:1px solid var(--steel-soft)}
 }
 </style>
 </head>
 <body>
 
-<header class="top dark"><div class="wrap">
-  <a href="/" aria-label="Ringomotive home"><img src="/logo.svg" alt="Ringomotive" width="160" height="28"></a>
-  <nav aria-label="Main"><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#questions">Questions</a>
-    <a class="btn" href="/start"><span class="long">Claim your free month</span><span class="short">Free month</span></a></nav>
+<header class="top"><div class="wrap">
+  <a href="/" aria-label="Ringomotive home"><img src="/logo-light-bg.svg" alt="Ringomotive" width="160" height="28"></a>
+  <nav aria-label="Main"><a href="#websites">Websites</a><a href="#receptionist">AI receptionist</a><a href="#pricing">Pricing</a><a href="#questions">Questions</a>
+    <a class="btn" href="/start"><span class="long">Get a free mockup</span><span class="short">Free mockup</span></a></nav>
 </div></header>
 
 <main>
 <section class="hero"><div class="wrap">
-  <div class="hero-copy">
-    <h1>Tools down.<br>Still booking.</h1>
-    <p class="lead">When you can't get to the phone, Ringomotive replies to the customer in seconds, chases the quote and gets the job booked. Built for car specialists.</p>
+  <div>
+    <p class="kicker">For independent car dealers and garages</p>
+    <h1>More enquiries.<br>Every one answered.</h1>
+    <p class="lead">Ringomotive builds you a website that brings enquiries in, and an AI receptionist that answers every one, day or night. Set up for you, from £19 a month.</p>
     <div class="actions">
-      <a class="btn light" href="/start">Claim your free month</a>
+      <a class="btn" href="/start">Get your free homepage mockup</a>
       <a class="textlink" href="https://ig.me/m/ringomotive">Or DM "DEMO" on Instagram</a>
     </div>
-    <p class="fine">No card needed. Your free month starts the day you go live. You keep your number.</p>
+    <p class="fine">See your new homepage before you pay anything. No card, no contract.</p>
   </div>
-  <figure class="hero-clip"><div class="clip"><video src="/ad-540.mp4" poster="/ad-poster.jpg" autoplay muted loop playsinline aria-label="A missed call answered by text and booked in"></video></div><figcaption>What happens when you miss a call.</figcaption></figure>
+
+  <figure class="listing" aria-label="Example: a car page on a Ringomotive website, with the AI receptionist's log underneath">
+    <div class="bar"><i></i><i></i><i></i><span>yourdealership.co.uk/used/vw-golf-r</span></div>
+    <div class="sticker">
+      <div class="reg"><span>Used car</span><b>RG19 MTV</b></div>
+      <h2>Volkswagen Golf R</h2>
+      <p class="sub">2.0 TSI 4MOTION DSG, 5dr</p>
+      <dl>
+        <div><dt>Year</dt><dd>2019</dd></div>
+        <div><dt>Mileage</dt><dd>38,400</dd></div>
+        <div><dt>Fuel</dt><dd>Petrol</dd></div>
+        <div><dt>Owners</dt><dd>2</dd></div>
+      </dl>
+      <div class="price"><strong>£22,995</strong><span>Finance and part-ex welcome</span></div>
+    </div>
+    <div class="log">
+      <h3>Tonight, while you were shut</h3>
+      <ol>
+        <li><time>19:42</time><span>Website enquiry: finance on the Golf. <b>Replied</b></span></li>
+        <li><time>21:15</time><span>Call: "Is the Golf still available?" <b>Answered</b></span></li>
+        <li><time>21:17</time><span>Part-ex taken: Focus ST, 61k miles</span></li>
+        <li><time>21:18</time><span><b>Viewing booked: Sat 10:00</b></span></li>
+      </ol>
+    </div>
+  </figure>
 </div></section>
 
 <section class="board" aria-label="Who it's for"><div class="wrap">
   <p class="board-h">Built for</p>
   <ul>
-    <li>PPF &amp; wraps</li><li>Detailing &amp; ceramic</li><li>Window tinting</li><li>Dent &amp; smart repair</li><li>Alloy repair</li><li>Remaps</li><li>Mobile mechanics</li><li>Body shops</li><li>Independent garages</li>
+    <li class="first">Independent car dealers</li><li>Van &amp; 4x4 dealers</li><li>Prestige &amp; sports car specialists</li><li>Independent garages</li><li>Body shops</li><li>Mobile mechanics</li><li>Tuning &amp; detailing specialists</li>
   </ul>
 </div></section>
 
-<section class="band white" id="how"><div class="wrap">
-  <div class="how-head">
-    <div>
-      <h2>One missed call, start to finish.</h2>
-      <p class="intro">Customers ring two or three places and book whoever gets back first. This is what happens when they ring you mid-job.</p>
-    </div>
+<section class="band white" id="websites"><div class="wrap">
+  <span class="pillar-no">01 · Websites</span>
+  <h2>A website that sells the car before they ring.</h2>
+  <p class="intro">Most buyers look you up on their phone before they come down. We build you a fast, modern site that shows your stock properly and turns lookers into enquiries, then keep it up to date for you.</p>
+  <div class="site-grid">
+    <div><h3>Built for phones</h3><p>Big photos, quick to load, easy to scroll on a lunch break. Because that's where buyers find you.</p></div>
+    <div><h3>Every car on its own page</h3><p>Photos, spec, price and a clear "enquire", "finance" or "part-ex" button on every car.</p></div>
+    <div><h3>Enquiries straight to your phone</h3><p>Every form lands on your phone in seconds as a tidy card, with the car, the customer and what they want.</p></div>
+    <div><h3>Found on Google</h3><p>Set up properly for local search: your area, your opening hours, your Google Business Profile linked in.</p></div>
+    <div><h3>Changes done for you</h3><p>New photos, prices, opening hours or offers: send them over and we update the site.</p></div>
+    <div><h3>Your site, your name</h3><p>Your domain stays in your name. If you ever leave, you can take the site with you.</p></div>
   </div>
-  <ol class="run">
-    <li><time>14:02</time><span class="tick" aria-hidden="true"></span><div><h3>Missed call</h3><p>You're halfway through a correction with a polisher in your hand.</p></div></li>
-    <li><time>14:02</time><span class="tick" aria-hidden="true"></span><div><h3>They get a text</h3><p>Written in your words, so it sounds like you.</p><q>Sorry we missed you, we're on a car. What's the car and what do you need? Send a photo and we'll quote.</q></div></li>
-    <li><time>14:06</time><span class="tick" aria-hidden="true"></span><div><h3>They reply</h3><p>It lands on your phone as a tidy job card.</p>
-      <dl class="jobcard"><dt>Vehicle</dt><dd>VW Golf R, 2019</dd><dt>Work</dt><dd>Ceramic coating</dd><dt>Area</dt><dd>Bramhall</dd><dt>Photos</dt><dd>3 attached</dd></dl></div></li>
-    <li><time>Day 2</time><span class="tick" aria-hidden="true"></span><div><h3>Quote chased</h3><p>Gone quiet after your quote? A friendly nudge goes out, and again on day 5.</p></div></li>
-    <li><time>Booked</time><span class="tick" aria-hidden="true"></span><div><h3>Job in the diary</h3><p>Reminder the day before. Review request once it's done.</p></div></li>
-  </ol>
+  <p class="note"><b>Your stock:</b> we link your site to your stock system or Autotrader listings wherever they allow it. Where they don't yet, send us the reg and photos and we add the car for you within one working day.</p>
 </div></section>
 
-<section class="band"><div class="wrap">
-  <h2>Everything that slips while you're working.</h2>
+<section class="band" id="receptionist"><div class="wrap">
+  <span class="pillar-no">02 · AI receptionist</span>
+  <h2>Never miss a buyer again.</h2>
+  <p class="intro">Buyers ring two or three dealers about the same kind of car and go with whoever answers. Ringomotive answers your phone when you can't, day or night, and books them in.</p>
+  <ol class="run">
+    <li><time>21:15</time><span class="tick" aria-hidden="true"></span><div><h3>A buyer rings</h3><p>You're shut, or on the forecourt with another customer.</p></div></li>
+    <li><time>21:15</time><span class="tick" aria-hidden="true"></span><div><h3>It's answered</h3><p>Your AI receptionist picks up in your dealership's name and answers from your stock list.</p><q>Yes, the Golf R's still here. Would you like to come and see it? I can book you in.</q></div></li>
+    <li><time>21:17</time><span class="tick" aria-hidden="true"></span><div><h3>You get the details</h3><p>A tidy card on your phone, ready for the morning.</p>
+      <dl class="jobcard"><dt>Car</dt><dd>VW Golf R, 2019</dd><dt>Part-ex</dt><dd>Focus ST, 61k</dd><dt>Finance</dt><dd>Interested</dd><dt>Viewing</dt><dd>Sat 10:00</dd></dl></div></li>
+    <li><time>Day 2</time><span class="tick" aria-hidden="true"></span><div><h3>Chased if they go quiet</h3><p>Enquired but didn't book? A friendly text goes out on day 2, and again on day 5.</p></div></li>
+    <li><time>Sat</time><span class="tick" aria-hidden="true"></span><div><h3>On the forecourt</h3><p>Reminder the day before, so they turn up.</p></div></li>
+  </ol>
   <div class="covers">
-    <div><h3>Instant text-back</h3><p>Every missed call gets a reply in seconds, asking for the car, the job and a photo, with your booking link.</p></div>
-    <div><h3>AI receptionist</h3><p>Answers calls you can't, gives your prices, offers slots and books the job. You get a summary.</p></div>
-    <div><h3>Quotes that chase themselves</h3><p>Quiet quotes get a follow-up on day 2 and day 5, so fewer jobs go to whoever replied faster.</p></div>
-    <div><h3>One inbox</h3><p>Calls, Instagram, WhatsApp, texts and your website form in one place.</p></div>
-    <div><h3>Monthly report</h3><p>On the 1st: enquiries caught, jobs booked and roughly what they were worth.</p></div>
-    <div><h3>Set up for you</h3><p>We do the setup and write the replies in your words. Nothing to learn.</p></div>
+    <div><h3>Answers every call</h3><p>Out of hours, at lunch, when you're mid test drive. Hands over to you whenever a customer asks for a person.</p></div>
+    <div><h3>Books viewings and test drives</h3><p>Offers your free slots and books them in. Garages: MOTs, services and repairs.</p></div>
+    <div><h3>Missed calls texted back</h3><p>If a call does slip through, the customer gets a text in seconds asking what they're after.</p></div>
+    <div><h3>Takes the details you need</h3><p>Part-ex reg and mileage, finance interest, the car they want and when they can come.</p></div>
+    <div><h3>One place for every enquiry</h3><p>Calls, texts and website enquiries together on your phone, so nothing gets lost.</p></div>
+    <div><h3>Monthly report</h3><p>On the 1st: calls answered, viewings booked and enquiries chased.</p></div>
   </div>
+  <p class="garages"><b>Run a garage or a specialist workshop?</b> Same idea: your receptionist books MOTs, services and quotes while you're under a car, and your site shows your prices and reviews.</p>
 </div></section>
 
 <section class="band white" id="pricing"><div class="wrap">
-  <h2>Pick your spec.</h2>
-  <p class="intro">One extra job a month pays for it. Monthly rolling, 30 days' notice to cancel, and your first month is free from the day you go live.</p>
+  <h2>Simple prices.</h2>
+  <p class="intro">Monthly rolling, 30 days' notice, no contract. Your first month is free from the day you go live.</p>
   <div class="table-scroll">
     <table class="plans">
       <thead><tr>
-        <th scope="col" class="spec-h">Spec</th>
-        <th scope="col"><span class="name">Lite</span><span class="amt">£20<small> a month</small></span></th>
-        <th scope="col" class="rec"><span class="flag">Recommended</span><span class="name">Standard</span><span class="amt">£40<small> a month</small></span></th>
-        <th scope="col"><span class="name">Pro</span><span class="amt">£75<small> a month</small></span></th>
+        <th scope="col" class="spec-h">What you get</th>
+        <th scope="col"><span class="name">Website</span><span class="amt">£19<small> a month</small></span></th>
+        <th scope="col"><span class="name">AI receptionist</span><span class="amt">£49<small> a month</small></span></th>
+        <th scope="col" class="rec"><span class="flag">Best value</span><span class="name">Website + receptionist</span><span class="amt">£59<small> a month</small></span></th>
       </tr></thead>
       <tbody>
-        <tr><th scope="row">Setup fee</th><td>£29</td><td>£49</td><td>£79</td></tr>
-        <tr><th scope="row">Text-back on every missed call</th><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-        <tr><th scope="row">Out-of-hours replies and booking link</th><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-        <tr><th scope="row">Quote follow-ups on day 2 and day 5</th><td class="n">No</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-        <tr><th scope="row">Reminders and review requests</th><td class="n">No</td><td class="y">Yes</td><td class="y">Yes</td></tr>
-        <tr><th scope="row">AI receptionist answering calls</th><td class="n">No</td><td>Or text-back, your choice</td><td class="y">Yes</td></tr>
-        <tr><th scope="row">Instagram, WhatsApp and web in one inbox</th><td class="n">No</td><td class="n">No</td><td class="y">Yes</td></tr>
-        <tr><th scope="row">Monthly report</th><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td></tr>
+        <tr><th scope="row">Build or setup fee</th><td>£149</td><td>Free</td><td class="y recc">Free</td></tr>
+        <tr><th scope="row">Your own website, built for phones</th><td class="y">Yes</td><td class="n">No</td><td class="y recc">Yes</td></tr>
+        <tr><th scope="row">Every car or service on its own page</th><td class="y">Yes</td><td class="n">No</td><td class="y recc">Yes</td></tr>
+        <tr><th scope="row">Updates and changes done for you</th><td class="y">Yes</td><td class="n">No</td><td class="y recc">Yes</td></tr>
+        <tr><th scope="row">AI receptionist answering calls, day and night</th><td class="n">No</td><td class="y">Yes</td><td class="y recc">Yes</td></tr>
+        <tr><th scope="row">Viewings, test drives and services booked</th><td class="n">No</td><td class="y">Yes</td><td class="y recc">Yes</td></tr>
+        <tr><th scope="row">Missed calls texted back in seconds</th><td class="n">No</td><td class="y">Yes</td><td class="y recc">Yes</td></tr>
+        <tr><th scope="row">Enquiries chased on day 2 and day 5</th><td class="n">No</td><td class="y">Yes</td><td class="y recc">Yes</td></tr>
+        <tr><th scope="row">Enquiries straight to your phone</th><td class="y">Yes</td><td class="y">Yes</td><td class="y recc">Yes</td></tr>
+        <tr><th scope="row">Monthly report</th><td class="y">Yes</td><td class="y">Yes</td><td class="y recc">Yes</td></tr>
       </tbody>
       <tfoot><tr><td></td>
-        <td><a class="btn line" href="/start?plan=lite">Choose Lite</a></td>
-        <td><a class="btn" href="/start?plan=standard">Choose Standard</a></td>
-        <td><a class="btn line" href="/start?plan=pro">Choose Pro</a></td>
+        <td><a class="btn line" href="/start?plan=website">Website</a></td>
+        <td><a class="btn line" href="/start?plan=receptionist">Receptionist</a></td>
+        <td class="recc"><a class="btn" href="/start?plan=full">Choose both</a></td>
       </tr></tfoot>
     </table>
   </div>
-  <p class="founding"><b>Founding clients:</b> the first 5 businesses get the setup fee waived, in return for an honest testimonial once it's proved itself.</p>
+  <p class="founding"><b>Founding clients:</b> the first 5 businesses get the website build free too, in return for an honest review once it's proved itself.</p>
+  <p class="fine">The receptionist covers up to 300 minutes of answered calls a month, which is plenty for most independents. Busier than that? We'll agree a price with you first.</p>
 </div></section>
 
 <section class="band" id="questions"><div class="wrap qa">
   <h2>Questions.</h2>
   <div>
-    <details><summary>Do I keep my phone number?</summary><p>Yes. Your number stays exactly the same. Calls you can't answer are diverted to Ringomotive, which replies for you.</p></details>
-    <details><summary>How quickly can I start?</summary><p>We'll text you within one working day of signing up to book a 20-minute setup call. We set everything up for you and have you live within a week, and your free month starts from the day you go live. Prefer not to do a call? Choose set up by email and we'll do it all over email instead.</p></details>
-    <details><summary>I'm not techy. Is it hard to set up?</summary><p>No. On the call you turn on call forwarding (we send the exact code for your network) and that's most of it. We write the replies in your words and test everything with you.</p></details>
-    <details><summary>Will customers mind an automatic reply?</summary><p>The alternative is silence, and silence loses jobs. Replies are written in your words and only ask what you need to quote. Customers can reply as normal.</p></details>
-    <details><summary>Is there a contract?</summary><p>No. It's monthly rolling with 30 days' notice. The first month is free and we don't take card details to start.</p></details>
-    <details><summary>What happens to my customers' details?</summary><p>They're only used to reply to and follow up your enquiries. We never sell or reuse them, and they're deleted within 30 days if you leave.</p></details>
+    <details><summary>What's the free homepage mockup?</summary><p>Tell us your business name and current website (or Instagram), and we'll design what your new homepage could look like and send it to you. No charge and no obligation.</p></details>
+    <details><summary>Can my stock come across from Autotrader?</summary><p>We link to your stock system or Autotrader listings wherever they allow it. Where a link isn't possible yet, send us the reg and photos and we add the car for you within one working day.</p></details>
+    <details><summary>Will customers know it's an AI?</summary><p>It answers in your dealership's name and says it's your assistant. It's polite, sticks to what you've told it, and passes the customer to you whenever they ask for a person.</p></details>
+    <details><summary>Do I keep my phone number?</summary><p>Yes. Your number stays exactly the same. Calls you can't answer are diverted to your receptionist.</p></details>
+    <details><summary>Do I own the website?</summary><p>Your domain stays in your name. If you ever leave, we'll hand the site over so you can take it with you.</p></details>
+    <details><summary>How quickly can I start?</summary><p>We'll be in touch within one working day. The receptionist is usually live within a week; a website takes one to two weeks once we have your photos and details.</p></details>
+    <details><summary>Is there a contract?</summary><p>No. It's monthly rolling with 30 days' notice, and your first month is free from the day you go live.</p></details>
+    <details><summary>What happens to my customers' details?</summary><p>They're only used to answer and follow up your enquiries. We never sell or reuse them, and they're deleted within 30 days if you leave.</p></details>
   </div>
 </div></section>
 
 <section class="close"><div class="wrap">
   <div>
-    <h2>Stop losing jobs to voicemail.</h2>
-    <p>Tell us how you work, we set it up, and you see exactly what it catches in your free month.</p>
+    <h2>See your new homepage before you pay a penny.</h2>
+    <p>Send us your details and we'll mock up your new site, then show you how the receptionist would answer your phone.</p>
   </div>
   <div>
-    <a class="btn" href="/start">Claim your free month</a>
+    <a class="btn" href="/start">Get your free mockup</a>
     <a class="alt" href="mailto:hello@ringomotive.co.uk">hello@ringomotive.co.uk</a>
+    <span class="slogan">First to answer. Any hour.</span>
   </div>
 </div></section>
 </main>
@@ -249,7 +310,7 @@ table.plans{width:100%;min-width:640px;border-collapse:collapse;background:var(-
   <div>© 2026 Ringomotive, Stockport. Ringomotive is a trading name of Ben Jones.</div>
   <div><a href="https://instagram.com/ringomotive">Instagram</a> &nbsp; <a href="mailto:hello@ringomotive.co.uk">hello@ringomotive.co.uk</a></div>
   <details id="privacy"><summary>Privacy notice</summary>
-    <p>Ringomotive (Ben Jones, Stockport) handles enquiry details on behalf of the businesses we work for, only so they can reply to and follow up your enquiry. Messages are sent through established providers such as Twilio. We never sell your details or use them for marketing. Details are kept only while the business uses Ringomotive and deleted within 30 days after. Reply STOP to any message to opt out. To ask about or delete your data, email hello@ringomotive.co.uk.</p>
+    <p>Ringomotive (Ben Jones, Stockport) builds websites and handles enquiry details on behalf of the businesses we work for, only so they can answer and follow up your enquiry. Calls and messages are handled through established providers such as Twilio. We never sell your details or use them for marketing. Details are kept only while the business uses Ringomotive and deleted within 30 days after. Reply STOP to any message to opt out. To ask about or delete your data, email hello@ringomotive.co.uk.</p>
   </details>
 </div></footer>
 
